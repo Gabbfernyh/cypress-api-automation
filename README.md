@@ -50,7 +50,7 @@ Este projeto foi criado para automatizar testes de API utilizando o framework Cy
 
 ## Estrutura do Projeto
 
-``
+```
 .
 ├── cypress/
 │   ├── e2e/
@@ -65,4 +65,4 @@ Este projeto foi criado para automatizar testes de API utilizando o framework Cy
 ├── cypress.config.js
 ├── package.json
 └── README.md
-``
+```
